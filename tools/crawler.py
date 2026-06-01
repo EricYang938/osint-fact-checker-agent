@@ -21,7 +21,6 @@ class NewsCrawler:
             page = await context.new_page()
 
             try:
-                # wait_until="domcontentloaded" 提升速度，不需等待所有圖片/廣告載入
                 await page.goto(url, wait_until="domcontentloaded", timeout=15000)
                 
                 # 網域路由 (Domain Routing)
@@ -30,7 +29,7 @@ class NewsCrawler:
                 elif "udn.com" in url:
                     return await self._parse_udn(page, url)
                 else:
-                    return {"error": "Unsupported domain", "url": url}
+                    return await self._parse_generic(page, url)
 
             except PlaywrightTimeoutError:
                 return {"error": "Timeout", "url": url}
@@ -99,6 +98,25 @@ class NewsCrawler:
         except Exception as e:
             # 如果出錯，將錯誤訊息回傳，方便 debug
             return {"error": f"UDN Parse Error: {str(e)}", "url": url}
+            
+    async def _parse_generic(self, page, url) -> dict:
+        """通用網頁解析器：遇到未知網域時，暴力提取所有網頁內文段落"""
+        try:
+            title_element = page.locator('h1').first
+            title = await title_element.inner_text() if await title_element.count() > 0 else "Generic Title"
+
+            # 抓取頁面中所有的 p 標籤文字
+            paragraphs = await page.locator('p').all_inner_texts()
+            content = " ".join([p.strip() for p in paragraphs if p.strip()])
+
+            return {
+                "source": "Generic_Web",
+                "title": title,
+                "content": content if content else "No text content found.",
+                "url": url
+            }
+        except Exception as e:
+            return {"error": f"Generic Parse Error: {str(e)}", "url": url}
 
 async def main():
     crawler = NewsCrawler(headless=True)

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "TW001",
+    "claim": "台灣發生規模 9.0 強震，造成超過十萬人死亡",
+    "label": "false",
+    "has_image": false,
+    "difficulty": "easy",
+    "source_urls": [],
+    "notes": "誇大數據，實際歷史紀錄從未有此規模傷亡"
+  },
+  {
+    "id": "TW002",
+    "claim": "政府宣布自明年起全面禁止燃油機車上路",
+    "label": "false",
+    "has_image": false,
+    "difficulty": "medium",
+    "source_urls": [],
+    "notes": "政策只限制新購，非全面禁止"
+  },
+  {
+    "id": "TW003",
+    "claim": "新型冠狀病毒疫苗已在台灣造成大規模死亡事件",
+    "label": "false",
+    "has_image": true,
+    "difficulty": "hard",
+    "source_urls": [],
+    "notes": "常見反疫苗謠言，附圖為舊圖新用"
+  },
+  {
+    "id": "TW004",
+    "claim": "颱風海葵造成南部地區嚴重淹水",
+    "label": "true",
+    "has_image": true,
+    "difficulty": "easy",
+    "source_urls": [],
+    "notes": "有可查證的氣象資料與新聞報導支持"
+  },
+  {
+    "id": "TW005",
+    "claim": "台灣電價將大幅調漲，漲幅逾五成",
+    "label": "partially_true",
+    "has_image": false,
+    "difficulty": "medium",
+    "source_urls": [],
+    "notes": "有調漲，但幅度遠低於五成"
+  },
+  {
+    "id": "TW006",
+    "claim": "某縣市長收受企業賄賂，已遭檢察官起訴",
+    "label": "false",
+    "has_image": false,
+    "difficulty": "hard",
+    "source_urls": [],
+    "notes": "混淆不同案件，當事人未被起訴"
+  },
+  {
+    "id": "TW007",
+    "claim": "台灣出口總額連續三季創歷史新高",
+    "label": "true",
+    "has_image": false,
+    "difficulty": "medium",
+    "source_urls": [],
+    "notes": "財政部統計資料可查"
+  },
+  {
+    "id": "TW008",
+    "claim": "某食品公司產品含有禁用添加物，已被全面下架",
+    "label": "partially_true",
+    "has_image": true,
+    "difficulty": "medium",
+    "source_urls": [],
+    "notes": "部分批次下架，並非全面"
+  },
+  {
+    "id": "TW009",
+    "claim": "中央銀行宣布將存款準備率調降兩個百分點",
+    "label": "false",
+    "has_image": false,
+    "difficulty": "easy",
+    "source_urls": [],
+    "notes": "央行從未發出此公告"
+  },
+  {
+    "id": "TW010",
+    "claim": "台灣某科技廠爆炸，造成數十名工人死亡",
+    "label": "false",
+    "has_image": true,
+    "difficulty": "hard",
+    "source_urls": [],
+    "notes": "照片取自國外舊事故，移植至本地謠言"
+  },
+  {
+    "id": "TW011",
+    "claim": "教育部宣布高中英文課時將削減一半",
+    "label": "false",
+    "has_image": false,
+    "difficulty": "medium",
+    "source_urls": [],
+    "notes": "課綱調整幅度遠小於此，且方向不同"
+  },
+  {
+    "id": "TW012",
+    "claim": "台積電宣布在台灣追加投資逾兩兆元",
+    "label": "true",
+    "has_image": false,
+    "difficulty": "easy",
+    "source_urls": [],
+    "notes": "有官方新聞稿與董事會記錄可查"
+  },
+  {
+    "id": "TW013",
+    "claim": "某藝人涉毒遭逮，警方已正式起訴",
+    "label": "partially_true",
+    "has_image": true,
+    "difficulty": "medium",
+    "source_urls": [],
+    "notes": "被捕屬實，但起訴時程報導有誤"
+  },
+  {
+    "id": "TW014",
+    "claim": "衛福部確認境外移入新型病毒，已出現人傳人跡象",
+    "label": "false",
+    "has_image": false,
+    "difficulty": "hard",
+    "source_urls": [],
+    "notes": "衛福部聲明遭斷章取義，無人傳人證據"
+  },
+  {
+    "id": "TW015",
+    "claim": "立法院三讀通過同婚配偶收養子女權利相關修法",
+    "label": "true",
+    "has_image": false,
+    "difficulty": "easy",
+    "source_urls": [],
+    "notes": "有立法院公報可查"
+  },
+  {
+    "id": "TW016",
+    "claim": "某縣市空氣污染指數連續一個月超標，已達紅色警戒",
+    "label": "partially_true",
+    "has_image": false,
+    "difficulty": "medium",
+    "source_urls": [],
+    "notes": "超標屬實，但並非整個月，且部分地區未達紅色"
+  },
+  {
+    "id": "TW017",
+    "claim": "衛星照片顯示中國軍艦已包圍台灣本島",
+    "label": "false",
+    "has_image": true,
+    "difficulty": "hard",
+    "source_urls": [],
+    "notes": "圖片為電腦合成，非真實衛星影像"
+  },
+  {
+    "id": "TW018",
+    "claim": "今年登革熱確診人數已超過去年全年總數",
+    "label": "true",
+    "has_image": false,
+    "difficulty": "easy",
+    "source_urls": [],
+    "notes": "疾管署統計可查"
+  },
+  {
+    "id": "TW019",
+    "claim": "某大學校長因貪污遭解職，已移送地院偵辦",
+    "label": "false",
+    "has_image": false,
+    "difficulty": "hard",
+    "source_urls": [],
+    "notes": "將兩起不同學校事件混為一談"
+  },
+  {
+    "id": "TW020",
+    "claim": "健保署公告明年起部分負擔費用將調整",
+    "label": "partially_true",
+    "has_image": false,
+    "difficulty": "easy",
+    "source_urls": [],
+    "notes": "調整屬實，但網路流傳的調幅數字有誤"
+  }
+]

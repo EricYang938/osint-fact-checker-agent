@@ -1,0 +1,440 @@
+[
+  {
+    "claim_id": "TW001",
+    "claim": "台灣發生規模 9.0 強震，造成超過十萬人死亡",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.475,
+    "actions": [
+      1,
+      3
+    ],
+    "rewards": [
+      -5.15,
+      4.85
+    ],
+    "total_reward": -0.3,
+    "n_steps": 2,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW002",
+    "claim": "政府宣布自明年起全面禁止燃油機車上路",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      0,
+      2,
+      3
+    ],
+    "rewards": [
+      -0.05,
+      -3.15,
+      4.85
+    ],
+    "total_reward": 1.65,
+    "n_steps": 3,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW003",
+    "claim": "新型冠狀病毒疫苗已在台灣造成大規模死亡事件",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.425,
+    "actions": [
+      3
+    ],
+    "rewards": [
+      5.0
+    ],
+    "total_reward": 5.0,
+    "n_steps": 1,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW004",
+    "claim": "颱風海葵造成南部地區嚴重淹水",
+    "true_label": "true",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      0,
+      2,
+      0,
+      2,
+      3
+    ],
+    "rewards": [
+      -0.05,
+      -3.15,
+      -2.2,
+      -5.3,
+      -5.3
+    ],
+    "total_reward": -16.0,
+    "n_steps": 5,
+    "early_stopped": true,
+    "truncated": true
+  },
+  {
+    "claim_id": "TW005",
+    "claim": "台灣電價將大幅調漲，漲幅逾五成",
+    "true_label": "partially_true",
+    "pred_label": "partially_true",
+    "pred_score": 0.475,
+    "actions": [
+      2,
+      3
+    ],
+    "rewards": [
+      -3.1,
+      4.9
+    ],
+    "total_reward": 1.8,
+    "n_steps": 2,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW006",
+    "claim": "某縣市長收受企業賄賂，已遭檢察官起訴",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.475,
+    "actions": [
+      1,
+      3
+    ],
+    "rewards": [
+      -5.15,
+      4.85
+    ],
+    "total_reward": -0.3,
+    "n_steps": 2,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW007",
+    "claim": "台灣出口總額連續三季創歷史新高",
+    "true_label": "true",
+    "pred_label": "partially_true",
+    "pred_score": 0.425,
+    "actions": [
+      3
+    ],
+    "rewards": [
+      5.0
+    ],
+    "total_reward": 5.0,
+    "n_steps": 1,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW008",
+    "claim": "某食品公司產品含有禁用添加物，已被全面下架",
+    "true_label": "partially_true",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      0,
+      0,
+      0,
+      2,
+      3
+    ],
+    "rewards": [
+      -0.05,
+      -2.1,
+      -2.15,
+      -3.25,
+      -5.25
+    ],
+    "total_reward": -12.8,
+    "n_steps": 5,
+    "early_stopped": true,
+    "truncated": true
+  },
+  {
+    "claim_id": "TW009",
+    "claim": "中央銀行宣布將存款準備率調降兩個百分點",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.475,
+    "actions": [
+      0,
+      3
+    ],
+    "rewards": [
+      -0.05,
+      4.95
+    ],
+    "total_reward": 4.9,
+    "n_steps": 2,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW010",
+    "claim": "台灣某科技廠爆炸，造成數十名工人死亡",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.575,
+    "actions": [
+      0,
+      2,
+      1,
+      1,
+      0
+    ],
+    "rewards": [
+      -0.05,
+      -3.15,
+      -5.3,
+      -7.45,
+      -12.5
+    ],
+    "total_reward": -28.45,
+    "n_steps": 5,
+    "early_stopped": false,
+    "truncated": true
+  },
+  {
+    "claim_id": "TW011",
+    "claim": "教育部宣布高中英文課時將削減一半",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.575,
+    "actions": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "rewards": [
+      -3.1,
+      -5.25,
+      -0.3,
+      4.7
+    ],
+    "total_reward": -3.95,
+    "n_steps": 4,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW012",
+    "claim": "台積電宣布在台灣追加投資逾兩兆元",
+    "true_label": "true",
+    "pred_label": "partially_true",
+    "pred_score": 0.575,
+    "actions": [
+      1,
+      0,
+      2,
+      1,
+      1
+    ],
+    "rewards": [
+      -5.15,
+      -0.2,
+      -3.3,
+      -7.45,
+      -17.6
+    ],
+    "total_reward": -33.7,
+    "n_steps": 5,
+    "early_stopped": false,
+    "truncated": true
+  },
+  {
+    "claim_id": "TW013",
+    "claim": "某藝人涉毒遭逮，警方已正式起訴",
+    "true_label": "partially_true",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      0,
+      1,
+      3
+    ],
+    "rewards": [
+      -0.05,
+      -5.2,
+      4.8
+    ],
+    "total_reward": -0.45,
+    "n_steps": 3,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW014",
+    "claim": "衛福部確認境外移入新型病毒，已出現人傳人跡象",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.575,
+    "actions": [
+      2,
+      2,
+      2,
+      0,
+      1
+    ],
+    "rewards": [
+      -3.1,
+      -5.2,
+      -5.3,
+      -0.35000000000000003,
+      -15.5
+    ],
+    "total_reward": -29.45,
+    "n_steps": 5,
+    "early_stopped": false,
+    "truncated": true
+  },
+  {
+    "claim_id": "TW015",
+    "claim": "立法院三讀通過同婚配偶收養子女權利相關修法",
+    "true_label": "true",
+    "pred_label": "partially_true",
+    "pred_score": 0.575,
+    "actions": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "rewards": [
+      -3.1,
+      -0.15000000000000002,
+      -5.3,
+      4.7
+    ],
+    "total_reward": -3.85,
+    "n_steps": 4,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW016",
+    "claim": "某縣市空氣污染指數連續一個月超標，已達紅色警戒",
+    "true_label": "partially_true",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      0,
+      0,
+      1,
+      3
+    ],
+    "rewards": [
+      -0.05,
+      -2.1,
+      -5.25,
+      4.75
+    ],
+    "total_reward": -2.65,
+    "n_steps": 4,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW017",
+    "claim": "衛星照片顯示中國軍艦已包圍台灣本島",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      1,
+      0,
+      3
+    ],
+    "rewards": [
+      -5.15,
+      -0.2,
+      4.8
+    ],
+    "total_reward": -0.55,
+    "n_steps": 3,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW018",
+    "claim": "今年登革熱確診人數已超過去年全年總數",
+    "true_label": "true",
+    "pred_label": "partially_true",
+    "pred_score": 0.575,
+    "actions": [
+      2,
+      0,
+      1,
+      2,
+      0
+    ],
+    "rewards": [
+      -3.1,
+      -0.15000000000000002,
+      -5.3,
+      -5.4,
+      -12.45
+    ],
+    "total_reward": -26.4,
+    "n_steps": 5,
+    "early_stopped": false,
+    "truncated": true
+  },
+  {
+    "claim_id": "TW019",
+    "claim": "某大學校長因貪污遭解職，已移送地院偵辦",
+    "true_label": "false",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      1,
+      1,
+      0,
+      3
+    ],
+    "rewards": [
+      -5.15,
+      -7.3,
+      -0.35,
+      4.65
+    ],
+    "total_reward": -8.15,
+    "n_steps": 4,
+    "early_stopped": true,
+    "truncated": false
+  },
+  {
+    "claim_id": "TW020",
+    "claim": "健保署公告明年起部分負擔費用將調整",
+    "true_label": "partially_true",
+    "pred_label": "partially_true",
+    "pred_score": 0.525,
+    "actions": [
+      2,
+      1,
+      2,
+      3
+    ],
+    "rewards": [
+      -3.1,
+      -5.25,
+      -5.35,
+      4.65
+    ],
+    "total_reward": -9.05,
+    "n_steps": 4,
+    "early_stopped": true,
+    "truncated": false
+  }
+]
